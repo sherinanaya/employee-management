@@ -1,0 +1,45 @@
+
+{
+  "employees": [
+    {
+      "id": 1,
+      "name": "Sherin",
+      "email": "sherin@gmail.com",
+      "department": "Engineering",
+      "designation": "Software Developer",
+      "status": "Active"
+    },
+    {
+      "id": 2,
+      "name": "Sharon",
+      "email": "sharon@gmail.com",
+      "department": "Human Resources",
+      "designation": "HR Executive",
+      "status": "Active"
+    },
+    {
+      "id": 3,
+      "name": "Jeffry",
+      "email": "jeffry@gmail.com",
+      "department": "Finance",
+      "designation": "Accountant",
+      "status": "Inactive"
+    },
+    {
+      "id": 4,
+      "name": "Joywyn",
+      "email": "joywyn@gmail.com",
+      "department": "Engineering",
+      "designation": "Frontend Developer",
+      "status": "Active"
+    },
+    {
+      "id": 5,
+      "name": "Isha",
+      "email": "isha@gmail.com",
+      "department": "Marketing",
+      "designation": "Marketing Executive",
+      "status": "Active"
+    }
+  ]
+}

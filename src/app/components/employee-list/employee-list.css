@@ -1,0 +1,132 @@
+
+.page-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.page-heading h2 {
+  margin-bottom: 5px;
+}
+
+.page-heading p {
+  color: #777;
+  margin: 0;
+}
+
+.add-button {
+  background: #2563eb;
+  color: white;
+  padding: 11px 18px;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+.filter-section {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.filter-section input,
+.filter-section select {
+  padding: 11px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  background: white;
+}
+
+.filter-section input {
+  flex: 1;
+  min-width: 200px;
+}
+
+.table-container {
+  overflow-x: auto;
+  background: white;
+  border-radius: 7px;
+  border: 1px solid #eee;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  min-width: 750px;
+}
+
+th, td {
+  padding: 15px;
+  border-bottom: 1px solid #eee;
+}
+
+th {
+  background: #f5f7fa;
+  color: #333;
+}
+
+.sortable {
+  cursor: pointer;
+}
+
+.sortable:hover {
+  background: #e9eef5;
+}
+
+.status {
+  padding: 5px 10px;
+  border-radius: 15px;
+  font-size: 12px;
+}
+
+.active {
+  background: #d1fae5;
+  color: #047857;
+}
+
+.inactive {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+}
+
+button {
+  border: none;
+  padding: 8px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.edit-button {
+  background: #e0e7ff;
+  color: #3730a3;
+}
+
+.delete-button {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.loading {
+  text-align: center;
+  padding: 40px;
+  color: #2563eb;
+}
+
+.error-message {
+  padding: 20px;
+  color: #b91c1c;
+  background: #fee2e2;
+}
+
+.empty-message {
+  text-align: center;
+  color: #777;
+  padding: 30px;
+}

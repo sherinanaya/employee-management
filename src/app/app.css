@@ -1,0 +1,46 @@
+.app-container {
+  min-height: 100vh;
+  background: #f5f7fb;
+}
+
+.app-header {
+  background: white;
+  padding: 22px 40px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.app-header h2 {
+  margin: 0;
+  color: #1e293b;
+}
+
+.app-header p {
+  margin: 6px 0 0;
+  color: #777;
+}
+
+.main-content {
+  padding: 30px 40px;
+  max-width: 1400px;
+  margin: auto;
+}
+
+@media (max-width: 600px) {
+  .app-header {
+    padding: 20px;
+  }
+
+  .main-content {
+    padding: 20px 12px;
+  }
+
+  .page-heading {
+    align-items: flex-start;
+    gap: 15px;
+    flex-direction: column;
+  }
+
+  .form-container {
+    padding: 20px;
+  }
+}

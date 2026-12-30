@@ -1,0 +1,68 @@
+{
+  "employees": [
+    {
+      "name": "Sherin",
+      "email": "sherin@gmail.com",
+      "department": "Human Resources",
+      "designation": "Software Developer",
+      "status": "Active",
+      "id": 1
+    },
+    {
+      "name": "Sharon",
+      "email": "sharon@gmail.com",
+      "department": "Human Resources",
+      "designation": "HR Executive",
+      "status": "Inactive",
+      "id": 2
+    },
+    {
+      "id": 3,
+      "name": "Jeffry",
+      "email": "jeffry@gmail.com",
+      "department": "Finance",
+      "designation": "Accountant",
+      "status": "Inactive"
+    },
+    {
+      "id": 4,
+      "name": "Joywyn",
+      "email": "joywyn@gmail.com",
+      "department": "Engineering",
+      "designation": "Frontend Developer",
+      "status": "Active"
+    },
+    {
+      "id": 5,
+      "name": "Isha",
+      "email": "isha@gmail.com",
+      "department": "Marketing",
+      "designation": "Marketing Executive",
+      "status": "Active"
+    },
+    {
+      "name": "Tarun",
+      "email": "tarun@example.com",
+      "department": "Finance",
+      "designation": "Intern",
+      "status": "Active",
+      "id": 6
+    },
+    {
+      "name": "Sruthi",
+      "email": "sruthi@gmail.com",
+      "department": "Human Resources",
+      "designation": "Doctor",
+      "status": "Active",
+      "id": 7
+    },
+    {
+      "name": "Srivarshini",
+      "email": "sri@gmail.com",
+      "department": "Engineering",
+      "designation": "Senior SDE 2",
+      "status": "Active",
+      "id": 8
+    }
+  ]
+}

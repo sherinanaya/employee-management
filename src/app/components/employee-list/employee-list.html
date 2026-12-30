@@ -1,0 +1,141 @@
+<div class="page-heading">
+  <div>
+    <h2>Employees</h2>
+    <p>View and manage employee information</p>
+  </div>
+
+  <a routerLink="/employees/add" class="add-button">
+    + Add Employee
+  </a>
+</div>
+
+<!-- Search and Filters -->
+<div class="filter-section">
+
+  <input
+    type="text"
+    placeholder="Search by employee name..."
+    [value]="searchText"
+    (input)="searchText = $any($event.target).value; applyFilters()"
+  />
+
+  <select
+    [value]="selectedDepartment"
+    (change)="selectedDepartment = $any($event.target).value; applyFilters()"
+  >
+    <option value="">All Departments</option>
+
+    <option
+      *ngFor="let department of departments"
+      [value]="department"
+    >
+      {{ department }}
+    </option>
+  </select>
+
+  <select
+    [value]="selectedStatus"
+    (change)="selectedStatus = $any($event.target).value; applyFilters()"
+  >
+    <option value="">All Status</option>
+    <option value="Active">Active</option>
+    <option value="Inactive">Inactive</option>
+  </select>
+
+</div>
+
+<!-- Loading -->
+<div *ngIf="loading" class="loading">
+  Loading employees...
+</div>
+
+<!-- Error -->
+<div *ngIf="errorMessage" class="error-message">
+  {{ errorMessage }}
+
+  <button (click)="loadEmployees()">
+    Retry
+  </button>
+</div>
+
+<!-- Employee Table -->
+<div *ngIf="!loading && !errorMessage" class="table-container">
+
+  <table>
+
+    <thead>
+      <tr>
+        <th>ID</th>
+
+        <th (click)="sortBy('name')" class="sortable">
+          Name
+          <span *ngIf="sortColumn === 'name'">
+            {{ sortDirection === 'asc' ? '↑' : '↓' }}
+          </span>
+        </th>
+
+        <th>Email</th>
+
+        <th (click)="sortBy('department')" class="sortable">
+          Department
+          <span *ngIf="sortColumn === 'department'">
+            {{ sortDirection === 'asc' ? '↑' : '↓' }}
+          </span>
+        </th>
+
+        <th>Designation</th>
+        <th>Status</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+
+    <tbody>
+
+      <tr *ngFor="let employee of filteredEmployees">
+
+        <td>{{ employee.id }}</td>
+        <td>{{ employee.name }}</td>
+        <td>{{ employee.email }}</td>
+        <td>{{ employee.department }}</td>
+        <td>{{ employee.designation }}</td>
+
+        <td>
+          <span
+            class="status"
+            [ngClass]="employee.status === 'Active' ? 'active' : 'inactive'"
+          >
+            {{ employee.status }}
+          </span>
+        </td>
+
+        <td class="actions">
+
+          <button
+            class="edit-button"
+            (click)="editEmployee(employee.id)"
+          >
+            Edit
+          </button>
+
+          <button
+            class="delete-button"
+            (click)="deleteEmployee(employee)"
+          >
+            Delete
+          </button>
+
+        </td>
+
+      </tr>
+
+      <tr *ngIf="filteredEmployees.length === 0">
+        <td colspan="7" class="empty-message">
+          No employees found.
+        </td>
+      </tr>
+
+    </tbody>
+
+  </table>
+
+</div>
